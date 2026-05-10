@@ -1,0 +1,111 @@
+export default function App() {
+  return (
+    <div className="min-h-screen bg-gradient-to-b from-sky-100 via-blue-50 to-green-50 text-gray-800 font-sans">
+      {/* Hero Section */}
+      <header className="bg-[url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e')] bg-cover bg-center text-white py-24 px-6 relative">
+        <div className="absolute inset-0 bg-black/50"></div>
+
+        <div className="max-w-5xl mx-auto text-center relative z-10">
+          <h1 className="text-5xl font-bold mb-4">
+            How to Effectively Catch and Release Fish
+          </h1>
+
+          <p className="text-xl max-w-3xl mx-auto">
+            Senior Project by Dawson Jean about proper catch-and-release fishing techniques
+            and the benefits of conservation-focused fishing.
+          </p>
+        </div>
+      </header>
+
+      {/* Navigation */}
+      <nav className="bg-green-900/95 text-white shadow-lg sticky top-0 z-50 backdrop-blur-sm">
+        <div className="max-w-5xl mx-auto flex justify-center gap-8 py-4 text-lg font-medium">
+          <a href="#about" className="hover:text-yellow-300">About</a>
+          <a href="#benefits" className="hover:text-blue-300">Benefits</a>
+          <a href="#techniques" className="hover:text-blue-300">Techniques</a>
+          <a href="#conclusion" className="hover:text-blue-300">Conclusion</a>
+        </div>
+      </nav>
+
+      {/* About Section */}
+      <section id="about" className="max-w-5xl mx-auto py-16 px-6">
+        <h2 className="text-4xl font-bold mb-6 text-blue-700 text-center">
+          What is Catch-and-Release Fishing?
+        </h2>
+
+        <div className="bg-white/90 rounded-3xl shadow-2xl border border-green-200 p-8">
+          <p className="text-xl leading-relaxed mb-4">
+            Catch-and-release fishing is a conservation practice where anglers release fish
+            back into the water instead of keeping them.
+          </p>
+
+          <p className="text-xl leading-relaxed">
+            Research shows that fish survival depends heavily on how the fish are handled,
+            the type of hooks used, and how quickly fish are returned to the water.
+          </p>
+        </div>
+      </section>
+
+      {/* Benefits */}
+      <section id="benefits" className="bg-gradient-to-b from-white to-blue-50 py-16 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-green-700 mb-12">
+            Benefits of Catch-and-Release Fishing
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-gradient-to-br from-blue-200 to-cyan-100 rounded-3xl shadow-2xl border border-blue-300 p-8">
+              <ul className="text-2xl leading-loose font-medium list-disc ml-8">
+                <li>Protects fish populations</li>
+                <li>Helps keep ecosystems balanced</li>
+                <li>Allows future generations to fish</li>
+                <li>Supports conservation efforts</li>
+              </ul>
+            </div>
+
+            <div className="bg-gradient-to-br from-green-200 to-lime-100 rounded-3xl shadow-2xl border border-green-300 p-8">
+              <p className="text-xl leading-relaxed">
+                Catch-and-release fishing helps reduce overfishing and allows more fish to
+                survive and reproduce.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Techniques */}
+      <section id="techniques" className="bg-gradient-to-b from-green-100 to-blue-100 py-16 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="text-4xl font-bold text-center text-blue-700 mb-12">
+            How to Properly Catch and Release Fish
+          </h2>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            <div className="bg-white/90 rounded-3xl shadow-2xl border border-green-200 p-8">
+              <ul className="text-2xl leading-loose font-medium list-disc ml-8">
+                <li>Use circle or barbless hooks</li>
+                <li>Wet your hands before touching fish</li>
+                <li>Limit air exposure to 10-15 seconds</li>
+                <li>Remove hooks gently</li>
+                <li>Release fish slowly back into the water</li>
+              </ul>
+            </div>
+
+            <div className="bg-gradient-to-br from-yellow-100 to-orange-100 rounded-3xl shadow-2xl border border-yellow-300 p-8">
+              <p className="text-xl leading-relaxed">
+                Circle hooks reduce injuries and improve fish survival rates after release.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-green-950 text-white text-center py-8 border-t-4 border-yellow-500">
+        <p className="text-lg">
+          Senior Project Website • Created by Dawson Jean • 2026
+        </p>
+      </footer>
+    </div>
+  );
+}
